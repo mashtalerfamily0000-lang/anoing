@@ -1,0 +1,164 @@
+{
+  "announce_common": {
+    "sounds": [
+      {
+        "name": "annoyingworld:announce_common",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.announce_common"
+  },
+  "announce_uncommon": {
+    "sounds": [
+      {
+        "name": "annoyingworld:announce_uncommon",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.announce_uncommon"
+  },
+  "announce_rare": {
+    "sounds": [
+      {
+        "name": "annoyingworld:announce_rare",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.announce_rare"
+  },
+  "announce_legendary": {
+    "sounds": [
+      {
+        "name": "annoyingworld:announce_legendary",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.announce_legendary"
+  },
+  "whoosh": {
+    "sounds": [
+      {
+        "name": "annoyingworld:whoosh",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.whoosh"
+  },
+  "honk": {
+    "sounds": [
+      {
+        "name": "annoyingworld:honk",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.honk"
+  },
+  "glitch": {
+    "sounds": [
+      {
+        "name": "annoyingworld:glitch",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.glitch"
+  },
+  "breath": {
+    "sounds": [
+      {
+        "name": "annoyingworld:breath",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.breath"
+  },
+  "scream_distant": {
+    "sounds": [
+      {
+        "name": "annoyingworld:scream_distant",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.scream_distant"
+  },
+  "static": {
+    "sounds": [
+      {
+        "name": "annoyingworld:static",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.static"
+  },
+  "heartbeat": {
+    "sounds": [
+      {
+        "name": "annoyingworld:heartbeat",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.heartbeat"
+  },
+  "boing": {
+    "sounds": [
+      {
+        "name": "annoyingworld:boing",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.boing"
+  },
+  "clown": {
+    "sounds": [
+      {
+        "name": "annoyingworld:clown",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.clown"
+  },
+  "boom_deep": {
+    "sounds": [
+      {
+        "name": "annoyingworld:boom_deep",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.boom_deep"
+  },
+  "chime": {
+    "sounds": [
+      {
+        "name": "annoyingworld:chime",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.chime"
+  },
+  "whisper": {
+    "sounds": [
+      {
+        "name": "annoyingworld:whisper",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.whisper"
+  },
+  "drone": {
+    "sounds": [
+      {
+        "name": "annoyingworld:drone",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.drone"
+  },
+  "tick": {
+    "sounds": [
+      {
+        "name": "annoyingworld:tick",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.annoyingworld.tick"
+  }
+}
